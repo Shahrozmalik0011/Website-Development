@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "organization": "Independent",
+  "date": "July 2026",
+  "abstract": "Reference guide for choosing UI visual styles, color palettes, typography pairings, and industry-specific design conventions, covering style selection, color-and-type systems by industry, dashboard/chart conventions, and an accessibility pre-delivery checklist. Written as an original reference rather than derived from any third-party package.",
+  "references": [
+    "references/ui-styles.md",
+    "references/color-and-typography.md",
+    "references/industry-guidance.md",
+    "references/accessibility-checklist.md"
+  ]
+}
